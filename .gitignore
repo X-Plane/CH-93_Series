@@ -1,0 +1,23 @@
+# --- CH93 package ---
+
+# Written by the unit at run time: the pilot's settings and the flight timers
+ch93_state.ini
+*.tmp
+*.bak
+
+# Release zips are built from scripts/ and attached to the GitHub Release, not committed
+*.zip
+
+# Only the manual PDF at the root is published
+*.pdf
+!/CH93_Manual.pdf
+
+# The XLua 2 runtime is not part of this package (get it from the XLua repository)
+*.xpl
+
+# Editor and tool leftovers
+*.log
+.vscode/
+__pycache__/
+Thumbs.db
+.DS_Store
