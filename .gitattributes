@@ -1,3 +1,4 @@
 *.obj -text
 *.png binary
 *.pdf binary
+*.jpg binary

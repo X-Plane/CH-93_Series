@@ -1,51 +1,68 @@
 # CH93 for X-Plane 12
 
-The Mid-Continent CH93 "Chronos" digital clock, rebuilt for X-Plane 12.
+The Mid-Continent CH93 "Chronos" digital clock, rebuilt for X-Plane 12: six LED digits, three working buttons and all seven part numbers.
 
-Six LED digits, three buttons and all seven part numbers. It runs on X-Plane's own clock and the aircraft's electrical bus.
+<img src="docs/gallery/hero.jpg" alt="The CH93 in the panel of a Cessna 172 in X-Plane 12">
 
-<p align="center"><img src="docs/gallery/ch93.png" width="480" alt="The CH93 6420093-2 showing local time 11:45:15"></p>
+**[Download](../../releases/latest)** · **[Manual (PDF)](CH93_Manual.pdf)** · **[Quick start](#quick-start-aircraft-authors)**
 
-## A quick look
+<sub>Every picture on this page was taken in X-Plane 12. In the day and night pictures, everything but the clock is blurred.</sub>
+
+## Day and night
 
 <table>
 <tr>
-<td width="50%"><img src="docs/gallery/cockpit.png" alt="The CH93 in the panel of a Cessna 172 in X-Plane 12"><br>
-<sub>A 2¼-inch hole is all it needs. Shown here mounted from behind, in a C172 panel.</sub></td>
-<td width="50%"><img src="docs/gallery/type1_type2.png" alt="A Type 1 unit and a Type 2 unit side by side"><br>
-<sub>Type 1 is a clock and flight timer. Type 2 adds a voltmeter and an outside air temperature display.</sub></td>
-</tr>
-<tr>
-<td><img src="docs/gallery/type2_modes.png" alt="The six modes of a Type 2 unit: local time, UTC, flight timer, timer, volts and OAT"><br>
-<sub>Local time, UTC, FLIGHT, TIMER, VOLTS and OAT. One MODE button steps through them, as on the real unit.</sub></td>
-<td><img src="docs/gallery/day_night.png" alt="The display at noon, at 17:40 and at 22:00"><br>
-<sub>Bright in the sun and dim at night. The display follows the light in the cockpit by itself.</sub></td>
-</tr>
-<tr>
-<td colspan="2"><img src="docs/gallery/part_numbers.png" alt="The USB ports of part numbers 6420093-0 to -6"><br>
-<sub>6420093-0 to -6: no USB, USB-A, USB-C, or both. One line in the settings file chooses the part number.</sub></td>
+<td width="50%"><img src="docs/gallery/light_day.jpg" alt="The CH93 in the cockpit by day"></td>
+<td width="50%"><img src="docs/gallery/light_night.jpg" alt="The CH93 in the cockpit at night"></td>
 </tr>
 </table>
 
-## Read the manual
+The display follows the light in the cockpit by itself. There is no dimmer to set up.
 
-Everything lives in **[CH93_Manual.pdf](CH93_Manual.pdf)**: the modes and buttons, setting the time, both timers, installing it, every setting, command and dataref, and where it differs from the real unit.
+## Seven part numbers
 
-This README stays short on purpose. One place to update, one place to look.
+One line in the settings file chooses the unit.
 
-## What you get
+<table>
+<tr>
+<td width="25%"><img src="docs/gallery/pn_0.jpg" alt="6420093-0"><br><b>-0</b> · Type 2<br><sub>No USB</sub></td>
+<td width="25%"><img src="docs/gallery/pn_1.jpg" alt="6420093-1"><br><b>-1</b> · Type 1<br><sub>Two USB-A, 2.1 A</sub></td>
+<td width="25%"><img src="docs/gallery/pn_2.jpg" alt="6420093-2"><br><b>-2</b> · Type 1<br><sub>Two USB-A, 3.0 A</sub></td>
+<td width="25%"><img src="docs/gallery/pn_3.jpg" alt="6420093-3"><br><b>-3</b> · Type 2<br><sub>One USB-A</sub></td>
+</tr>
+<tr>
+<td><img src="docs/gallery/pn_4.jpg" alt="6420093-4"><br><b>-4</b> · Type 2<br><sub>Two USB-A</sub></td>
+<td><img src="docs/gallery/pn_5.jpg" alt="6420093-5"><br><b>-5</b> · Type 2<br><sub>USB-C and USB-A</sub></td>
+<td><img src="docs/gallery/pn_6.jpg" alt="6420093-6"><br><b>-6</b> · Type 2<br><sub>Two USB-C</sub></td>
+<td><img src="docs/gallery/front_plate.jpg" alt="The unit with its square front plate"><br><b>Front plate</b><br><sub>On every unit as shipped; <code>hide_screws = on</code> removes it</sub></td>
+</tr>
+</table>
 
-- Local time and UTC, set the way the real unit is set, running on X-Plane's clock
-- A flight timer that starts with the engine, at lift-off or with power (you choose), and a total that cannot be reset
-- An elapsed timer and a countdown timer that keep running while you look at the other modes
-- On Type 2 units, the bus voltage and the outside air temperature, in °C or °F
-- The real unit's low-voltage shutdown, at 10 V, 12 V or 22 V depending on the part number
-- All seven part numbers, 6420093-0 to -6, with their own front panels and USB ports
-- A display that dims with the light around it, and lit button legends
-- Settings and timers kept from one flight to the next
-- 3D buttons that press in, and commands for your own bindings
-- A pop-out window of the whole unit, with its live display and working buttons
-- `Log.txt` lines that say what went wrong and who fixes it
+Type 1 is a clock and flight timer. Type 2 adds the bus voltage and the outside air temperature.
+The -5 is for 28 V aircraft: it goes dark below 22 V. The -6 needs 12 V, the others 10 V.
+
+## Six modes, one button
+
+<table>
+<tr>
+<td width="33%"><img src="docs/gallery/mode_local.jpg" alt="Local time"><br><b>Local time</b></td>
+<td width="33%"><img src="docs/gallery/mode_utc.jpg" alt="UTC"><br><b>UTC</b></td>
+<td width="33%"><img src="docs/gallery/mode_flight.jpg" alt="Flight timer"><br><b>FLIGHT</b> · hours flown</td>
+</tr>
+<tr>
+<td><img src="docs/gallery/mode_timer.jpg" alt="Timer"><br><b>TIMER</b> · up or down</td>
+<td><img src="docs/gallery/mode_volts.jpg" alt="Volts"><br><b>VOLTS</b> · Type 2</td>
+<td><img src="docs/gallery/mode_oat.jpg" alt="Outside air temperature"><br><b>OAT</b> · Type 2, °C or °F</td>
+</tr>
+</table>
+
+It runs on X-Plane's own clock, and keeps its settings and timers from one flight to the next.
+
+## A window of its own
+
+<img src="docs/gallery/popout.jpg" alt="The pop-out window over the X-Plane cockpit">
+
+Bind a key to `laminar/ch93/popup_toggle` to open the whole unit in a window, with its live display and working buttons.
 
 ## Quick start (aircraft authors)
 
@@ -62,9 +79,6 @@ This README stays short on purpose. One place to update, one place to look.
 
 Every setting, the flight timer choices, hiding the instrument it replaces, and the `[CH93]` lines in
 `Log.txt`: manual, *Installation and Settings*. Commands and datarefs: *Datarefs and Commands*.
-
-**Pop-out window.** Bind a key to `laminar/ch93/popup_toggle` to open the whole unit in a window of
-its own; see the manual, *Buttons and Modes*.
 
 **Needs** X-Plane 12.4.4 or later, and XLua 2 in the aircraft's `plugins/xlua/` (not included;
 get it from the [XLua repository](https://github.com/X-Plane/XLua)).
